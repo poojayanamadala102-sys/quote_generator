@@ -1,0 +1,35 @@
+body {
+  font-family: Georgia, serif;
+ background-image: linear-gradient(rgba(60, 35, 10, 0.4), rgba(60, 35, 10, 0.4)), url("golden.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f5e6c8;
+  text-align: center;
+  display: flex;
+justify-content: center;
+align-items: center;
+  min-height: 100vh;
+  #author {
+  color: #d4a84b;
+}
+
+button {
+  background-color: #b8860b;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d4a017;
+}
+.subtext {
+  font-size: 18px;
+  color: #d4a84b;
+  font-style: italic;
+}
+}
