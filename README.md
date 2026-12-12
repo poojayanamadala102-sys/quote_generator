@@ -18,5 +18,5 @@ This is our first GitHub project!
 HTML, CSS and JavaScript
 
 ## Team
-- Your Name: quotes.js
-- Friend's Name: (their part)
+- pooja: quotes.js
+- akshitha: (their part)
